@@ -1,0 +1,17 @@
+[
+  {
+    "name": "worker1.js",
+    "pid": 21308,
+    "running": true
+  },
+  {
+    "name": "worker2.js",
+    "pid": 22132,
+    "running": true
+  },
+  {
+    "name": "worker3.js",
+    "pid": 29212,
+    "running": true
+  }
+]
